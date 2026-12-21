@@ -1,0 +1,368 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#216e53"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Минералогия"><title>Минералогия — зачёт</title><style>body{margin:0;background:#eef3f0;color:#18342b;font:16px system-ui}main{max-width:760px;margin:24px auto;padding:24px;background:white;border-radius:20px;box-shadow:0 8px 40px #173a2312}h1{font-size:28px}h2{font-size:22px}button,select,input{font:inherit;box-sizing:border-box;width:100%;padding:14px;margin:5px 0;border:1px solid #b6c8bf;border-radius:10px;background:white;color:inherit}button{cursor:pointer;text-align:left}button:hover:not(:disabled){background:#e5f3eb}button.primary{background:#216e53;color:white;text-align:center}button:disabled{opacity:1;cursor:default}.stats{display:flex;gap:8px}.stats div{flex:1;background:#edf4ef;padding:12px;border-radius:10px;text-align:center}.stats b{display:block;font-size:25px}.green{color:#19764f}.red{color:#b43b3b}.ok{background:#d9f3e4;border-color:#19764f}.bad{background:#fbe2e2;border-color:#b43b3b}small{color:#536b60}.bar{height:9px;background:#dce7df;border-radius:10px;overflow:hidden;display:flex;margin:14px 0}.bar span{background:#27845e}.item{border-bottom:1px solid #dce7df;padding:12px 0}.feedback{padding:14px;background:#f0f5f2;border-radius:10px}label{display:block;margin-top:12px}@media(max-width:600px){main{margin:0;padding:16px;border-radius:0}}@media(prefers-color-scheme:dark){body{background:#12221b;color:#e3eee7}main,button,select,input{background:#20352b;color:inherit}.stats div,.feedback{background:#294338}small{color:#a7c0b1}.ok{background:#23583d}.bad{background:#633333}.green{color:#77d5a5}.red{color:#ff9999}}button{min-height:44px;touch-action:manipulation;-webkit-tap-highlight-color:transparent}input,select{font-size:16px}.stats div{min-width:0;overflow-wrap:anywhere}main{overflow-wrap:anywhere}@supports(padding:max(0px)){@media(max-width:600px){main{padding:max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}}}</style><main id="app"><h1>Минералогия — зачёт</h1><p>Загрузка игры… Если меню не появилось, откройте ссылку сайта в Safari или Chrome и убедитесь, что JavaScript включён.</p></main><script>
+const raw=`@1|Самородные элементы|Группа меди
+Медь|Cu|к|
+Серебро|Ag|к|кюстелит
+Золото|Au|к|электрум
+@1|Самородные элементы|Металлы
+Ртуть|Hg||амальгамы золота и серебра
+Платина|Pt|к|поликсен
+Изоферроплатина|Pt3Fe|к|
+Тетраферроплатина|PtFe|т|
+Железо (феррит)|α-Fe|к|камасит
+Тэнит|γ-(Fe,Ni)|к|
+@1|Самородные элементы|Минералы углерода
+Алмаз|C|к|борт;карбонадо
+Графит|C|г/тр|шунгит
+Лонсдейлит|C|г|
+Сера|S8|р|
+@1|Сульфиды и аналоги|Простые сульфиды
+Акантит|Ag2S|м|
+Аргентит|Ag2S|к|
+@1|Сульфиды и аналоги|Группа галенита
+Галенит|PbS|к|
+Клаусталит|PbSe|к|
+Алтаит|PbTe|к|
+@2|Сульфиды и аналоги|Группа сфалерита
+Сфалерит|ZnS|к|клейофан;марматит
+Метациннабарит|HgS|к|
+@2|Сульфиды и аналоги|Группа вюртцита
+Вюртцит|(Zn,Fe)S|г|
+@2|Сульфиды и аналоги|Группа никелина
+Никелин|NiAs|г|
+Троилит|FeS|г|
+Пирротин|Fe1-xS|м/г|
+@2|Сульфиды и аналоги|Простые сульфиды
+Пентландит|(Fe,Ni)9S8|к|
+Халькопирит|CuFeS2|т|
+Станнин|Cu2FeSnS4|т|
+Кубанит|CuFe2S3|р|
+Борнит|Cu5FeS4|к|
+Халькозин|Cu2S|м|
+Ковеллин|CuS|г|
+Киноварь|HgS|тр|
+@2|Сульфиды и аналоги|Группа стибнита
+Стибнит (антимонит)|Sb2S3|р|
+Висмутин|Bi2S3|р|
+@2|Сульфиды и аналоги|Простые сульфиды
+Реальгар|As4S4|м|
+Аурипигмент|As2S3|м|
+Молибденит|MoS2|г|
+@2|Сульфиды и аналоги|Дисульфиды
+Пирит|Fe[S2]|к|
+Марказит|Fe[S2]|р|
+@2|Сульфиды и аналоги|Сульфоарсениды
+Кобальтин|Co[AsS]|к|
+Герсдорфит|Ni[AsS]|к|
+Арсенопирит|Fe[AsS]|м|
+@2|Сульфиды и аналоги|Группа скуттерудита
+Скуттерудит|Co4[As4]3|к|шмальтин
+Никельскуттерудит|Ni4[As4]3|к|хлоантит
+@3|Сульфиды и аналоги|Группа прустита
+Прустит|Ag3[AsS3]|тр|
+Пираргирит|Ag3[SbS3]|тр|
+@3|Сульфиды и аналоги|Сульфосоли
+Буланжерит|Pb5[Sb4S11]|м|
+Джемсонит|Pb4Fe[Sb6S14]|м|
+Энаргит|Cu3[AsS4]|р|
+@3|Сульфиды и аналоги|Группа блёклых руд
+Теннантит|Cu10(Fe,Zn)2[AsS3]4S|к|
+Тетраэдрит|Cu10(Fe,Zn)2[SbS3]4S|к|фрайбергит;швацит
+@3|Галогениды|Галогениды
+Флюорит|CaF2|к|ратовкит
+Карналлит|KMgCl3·6H2O|р|
+Бишофит|MgCl2·6H2O|м|
+@3|Галогениды|Группа галита
+Галит|NaCl|к|
+Сильвин|KCl|к|
+@3|Окислы и гидроокислы|Группа периклаза
+Периклаз|MgO|к|
+@3|Окислы и гидроокислы|Группа гематита-корунда
+Корунд|Al2O3|тр|сапфир;рубин;наждак
+Гематит|Fe2O3|тр|железная слюдка;красный железняк;мартит
+@4|Окислы и гидроокислы|Группа рутила
+Касситерит|SnO2|т|деревянистое олово
+Пиролюзит|MnO2|т|
+Рутил|TiO2|т|ильменорутил;лейкоксен
+Стишовит|SiO2|т|
+@4|Окислы и гидроокислы|Группа уранинита
+Уранинит|UO2|к|настуран;урановая смолка
+Торианит|ThO2|к|
+@4|Окислы и гидроокислы|Окислы
+Бадделеит|ZrO2|м|
+Куприт|Cu2O|к|красная медная руда
+@4|Окислы и гидроокислы|Минералы кремнезёма
+α-Кварц|SiO2|тр|горный хрусталь;раухтопаз;аметист;морион;цитрин;празем;молочный кварц;халцедон;агат;сердолик;хризопраз;халцедоновый оникс;кремень;авантюрин;яшма;дымчатый кварц
+β-Кварц|SiO2|г|
+Тридимит|SiO2|г/р|
+Кристобалит|SiO2|к/т|
+Коэсит|SiO2|м|
+Опал|SiO2·nH2O|а|благородный опал;огненный опал;гиалит;кахолонг
+@4|Окислы и гидроокислы|Сложные окислы
+Хризоберилл|BeAl2O4|р|александрит
+@4|Окислы и гидроокислы|Группа шпинели
+Шпинель|MgAl2O4|к|плеонаст
+Магнетит|Fe²⁺Fe³⁺2O4|к|титаномагнетит;мушкетовит
+Хромит|FeCr2O4|к|рябчиковая руда
+Магнезиохромит|MgCr2O4|к|
+@5|Окислы и гидроокислы|Группа ильменита
+Ильменит|FeTiO3|тр|пикроильменит
+@5|Окислы и гидроокислы|Группа вольфрамита
+Гюбнерит|MnWO4|м|
+Ферберит|FeWO4|м|
+@5|Окислы и гидроокислы|Тантало-ниобаты
+Колумбит-(Fe)|(Fe,Mn)(Nb,Ta)2O6|р|
+Танталит-(Mn)|(Mn,Fe)(Ta,Nb)2O6|р|
+Самарскит-(Y)|YFe³⁺(Nb,Ta)2O8|м|
+Эшинит-(Ce)|(Ce,Ca,Th)(Ti,Nb)2O6|р|
+Пирохлор|(Na,Ca)2(Nb,Ti)2O6(OH,F)|к|гатчеттолит
+@5|Окислы и гидроокислы|Группа перовскита
+Перовскит|CaTiO3|р|
+Лопарит|(Na,Ce³⁺)TiO3|к|
+Браннерит|(U,REE,Th,Ca)(Ti,Fe)2O6|м|
+@5|Окислы и гидроокислы|Гидроокислы
+Гётит|α-FeO(OH)|р|гидрогётит
+Лепидокрокит|γ-FeO(OH)|р|
+Диаспор|α-AlO(OH)|р|
+Бёмит|γ-AlO(OH)|р|
+Гиббсит (гидраргиллит)|Al(OH)3|м|
+Манганит|MnO(OH)|м|псиломелан;вад
+Брусит|Mg(OH)2|тр|немалит
+@5|Карбонаты|Группа кальцита
+Кальцит|Ca[CO3]|тр|исландский шпат;папиршпат;мраморный оникс
+Родохрозит|Mn[CO3]|тр|
+Сидерит|Fe[CO3]|тр|
+Магнезит|Mg[CO3]|тр|брейнерит;фарфоровидный магнезит
+Смитсонит|Zn[CO3]|тр|
+@6|Карбонаты|Группа доломита
+Доломит|CaMg[CO3]2|тр|
+Анкерит|CaFe[CO3]2|тр|
+@6|Карбонаты|Группа арагонита
+Арагонит|Ca[CO3]|р|гороховый камень
+Витерит|Ba[CO3]|р|
+Стронцианит|Sr[CO3]|р|
+Церуссит|Pb[CO3]|р|
+@6|Карбонаты|Прочие карбонаты
+Малахит|Cu2[CO3](OH)2|м|
+Азурит|Cu3[CO3]2(OH)2|м|
+@6|Карбонаты|Группа бастнезита
+Бастнезит-(Ce)|Ce[CO3]F|г|
+@6|Карбонаты|Содовые минералы
+Натрон|Na2[CO3]·10H2O|м|
+@6|Нитраты|Нитраты
+Нитратин|Na[NO3]|тр|чилийская селитра;натровая селитра
+Нитер|K[NO3]|р|индийская селитра;калиевая селитра
+@6|Сульфаты|Группа барита
+Барит|Ba[SO4]|р|
+Целестин|Sr[SO4]|р|целестинобарит
+Англезит|Pb[SO4]|р|
+@6|Сульфаты|Сульфаты
+Ангидрит|Ca[SO4]|р|
+Тенардит|Na2[SO4]|р|
+Брошантит|Cu4[SO4](OH)6|м|
+@6|Сульфаты|Группа алунита
+Алунит|KAl3[SO4]2(OH)6|тр|
+Ярозит|KFe³⁺3[SO4]2(OH)6|тр|
+@6|Сульфаты|Сульфаты
+Гипс|Ca[SO4]·2H2O|м|селенит;алебастр
+Мирабилит|Na2[SO4]·10H2O|м|
+@7|Сульфаты|Водные сульфаты
+Эпсомит|Mg[SO4]·7H2O|р|
+@7|Сульфаты|Купоросы
+Халькантит|Cu[SO4]·5H2O|л|
+@7|Фосфаты, арсенаты, ванадаты|Фосфаты
+Монацит-(Ce)|Ce[PO4]|м|
+Ксенотим-(Y)|Y[PO4]|т|
+@7|Фосфаты, арсенаты, ванадаты|Группа апатита
+Фторапатит|Ca5[PO4]3F|г|
+Гидроксилапатит|Ca5[PO4]3(OH)|г|
+@7|Фосфаты, арсенаты, ванадаты|Группа вивианита
+Вивианит|Fe3[PO4]2·8H2O|м|керченит
+Эритрин|Co3[AsO4]2·8H2O|м|
+Аннабергит|Ni3[AsO4]2·8H2O|м|
+@7|Фосфаты, арсенаты, ванадаты|Фосфаты
+Бирюза|CuAl6[PO4]4(OH)8·4H2O|л|
+@7|Фосфаты, арсенаты, ванадаты|Урановые слюдки
+Отенит|Ca(UO2)2[PO4]2·11H2O|т|
+@7|Вольфраматы, молибдаты, хроматы|Группа шеелита
+Шеелит|Ca[WO4]|т|молибдошеелит
+@7|Вольфраматы, молибдаты, хроматы|Вольфраматы, молибдаты, хроматы
+Крокоит|Pb[CrO4]|м|
+Ферримолибдит|Fe2[MoO4]3·8H2O|р|
+@7|Бораты|Бораты
+Людвигит|(Mg,Fe²⁺)2Fe³⁺[BO3]O2|р|
+Гидроборацит|CaMg[B3O4(OH)3]2·3H2O|м|
+Улексит|NaCa[B5O6(OH)6]·5H2O|л|
+@8|Островные силикаты|Ортосиликаты
+Фенакит|Be2[SiO4]|тр|
+@8|Островные силикаты|Группа циркона
+Циркон|Zr[SiO4]|т|гиацинт;малакон
+Торит|Th[SiO4]|т|
+Коффинит|U[SiO4]|т|
+@8|Островные силикаты|Группа оливина
+Форстерит|Mg2[SiO4]|р|хризолит
+Фаялит|Fe2[SiO4]|р|
+Монтичеллит|CaMg[SiO4]|р|
+@8|Островные силикаты|Пиральспиты
+Пироп|Mg3Al2[SiO4]3|к|
+Альмандин|Fe3Al2[SiO4]3|к|
+Спессартин|Mn3Al2[SiO4]3|к|
+@8|Островные силикаты|Уграндиты
+Уваровит|Ca3Cr2[SiO4]3|к|
+Гроссуляр|Ca3Al2[SiO4]3|к|
+Андрадит|Ca3Fe2[SiO4]3|к|демантоид
+@8|Островные силикаты|Ортосиликаты с дополнительными анионами
+Топаз|Al2[SiO4](F,OH)2|р|
+Кианит (дистен)|Al(VI)2[SiO4]O|л|
+Андалузит|Al(VI)Al(V)[SiO4]O|р|хиастолит
+Ставролит|Fe²⁺Al4[SiO4]2O2(OH)2|м|
+Хлоритоид|(Fe²⁺,Mg)(Al,Fe³⁺)2[SiO4]O(OH)2|м|
+Титанит (сфен)|CaTi[SiO4]O|м|
+@8|Островные силикаты|Диортосиликаты
+Гемиморфит (каламин)|Zn4[Si2O7](OH)2·H2O|р|
+Лавсонит|CaAl2[Si2O7](OH)2·H2O|р|
+@8|Островные силикаты|Орто-диортосиликаты
+Везувиан|Ca10(Mg,Fe²⁺)2Al4[SiO4]5[Si2O7]2(OH,F)4|т|
+@9|Островные силикаты|Группа эпидота
+Эпидот|Ca2(Fe³⁺,Al)3[SiO4][Si2O7]O(OH)|м|
+Алланит (ортит)|(Ca,Ce)2(Al,Fe²⁺)3[SiO4][Si2O7]O(OH)|м|
+@9|Островные силикаты|Орто-диортосиликаты
+Цоизит|Ca2Al3[SiO4][Si2O7]O(OH)|р|тулит;танзанит
+Пумпеллиит|Ca2MgAl2[SiO4][Si2O7](OH)2·H2O|м|
+@9|Островные силикаты|Кольцевые силикаты
+Берилл|Be3Al2[Si6O18]|г|аквамарин;изумруд;гелиодор;воробьевит
+Кордиерит|(Mg,Fe)2Al3[AlSi5O18]|р|
+Диоптаз (аширит)|Cu6[Si6O18]·6H2O|тр|
+@9|Островные силикаты|Группа турмалина
+Дравит|Na(Mg,Fe²⁺)3Al6[Si6O18][BO3]3(OH,F)4|тр|
+Шерл|NaFe²⁺3Al6[Si6O18][BO3]3(OH,F)4|тр|
+Эльбаит|Na(Li,Al)3Al6[Si6O18][BO3]3(OH,F)4|тр|рубеллит;индиголит;верделит
+@9|Островные силикаты|Группа эвдиалита
+Эвдиалит|Na15Ca6Fe3Zr3Si[Si25O73](O,OH)3(Cl,OH)2|тр|
+@9|Цепочечные силикаты|Ортопироксены
+Энстатит|Mg2[Si2O6]|р|
+Бронзит|Fs10–30|р|
+Гиперстен|Fs30–50|р|
+Ферросилит|Fe²⁺2[Si2O6]|р|
+@9|Цепочечные силикаты|Кальциевые клинопироксены
+Диопсид|CaMg[Si2O6]|м|хромдиопсид
+Геденбергит|CaFe²⁺[Si2O6]|м|
+Авгит|(Ca,Na)(Mg,Fe²⁺,Fe³⁺,Al,Ti)[(Si,Al)2O6]|м|
+Омфацит|(Ca,Na)(Mg,Al)[Si2O6]|м|
+Пижонит|(Mg,Fe²⁺,Ca)(Mg,Fe²⁺)[Si2O6]|м|
+@9|Цепочечные силикаты|Щелочные клинопироксены
+Эгирин|NaFe³⁺[Si2O6]|м|эгирин-авгит
+Жадеит|NaAl[Si2O6]|м|
+Сподумен|LiAl[Si2O6]|м|кунцит;гидденит
+@10|Цепочечные силикаты|Пироксеноиды
+Волластонит|Ca3[Si3O9]|л|
+Родонит|CaMn4[Si5O15]|л|орлец
+Астрофиллит|(K,Na)3(Fe²⁺,Mn)7Ti2[Si4O12]2(O,OH)7|л|
+@10|Ленточные силикаты|Ленточные алюмосиликаты
+Силлиманит|Al(VI)[Al(IV)SiO5]|р|
+@10|Ленточные силикаты|Магнезиально-железистые амфиболы
+Антофиллит|□Mg2Mg5[Si8O22](OH)2|р|антофиллит-асбест
+Куммингтонит|□Mg2Mg5[Si8O22](OH)2|м|
+Жедрит|□(Mg,Fe²⁺)2(Mg,Fe²⁺)3Al2[Al2Si6O22](OH)2|р|
+@10|Ленточные силикаты|Кальциевые и кальций-натровые амфиболы
+Тремолит|□Ca2Mg5[Si8O22](OH)2|м|
+Актинолит|□Ca2(Mg,Fe²⁺)5[Si8O22](OH)2|м|нефрит
+@10|Ленточные силикаты|Роговые обманки
+Магнезиогорнблендит|□Ca2Mg4(Al,Fe³⁺)[Si7AlO22](OH)2|м|
+Паргасит|NaCa2(Mg4Al)[Si6Al2O22](OH)2|м|
+Гастингсит|NaCa2(Fe²⁺4Fe³⁺)[Si6Al2O22](OH)2|м|
+@10|Ленточные силикаты|Натриевые амфиболы
+Глаукофан|□Na2Mg3Al2[Si8O22](OH)2|м|
+Рибекит|□Na2Fe²⁺3Fe³⁺2[Si8O22](OH)2|м|крокидолит-асбест
+Арфведсонит|NaNa2Fe²⁺4Fe³⁺[Si8O22](OH)2|м|
+@10|Слоистые силикаты|Группа каолинита
+Каолинит|Al4[Si4O10](OH)8|л|
+Диккит|Al4[Si4O10](OH)8|м|
+Накрит|Al4[Si4O10](OH)8|м|
+@11|Слоистые силикаты|Группа серпентина
+Хризотил|(Mg,Fe)6[Si4O10](OH)8|м|хризотил-асбест
+Лизардит|(Mg,Fe)6[Si4O10](OH)8|м|
+Антигорит|(Mg,Fe)6[Si4O10](OH)8|м|
+@11|Слоистые силикаты|Группа талька
+Тальк|Mg3[Si4O10](OH)2|м|стеатит;благородный тальк
+Пирофиллит|Al2[Si4O10](OH)2|м|агальматолит
+@11|Слоистые силикаты|Группа смектитов
+Монтмориллонит|(Na,Ca)0.3(Al,Mg)2[Si4O10](OH)2·nH2O|м|
+Нонтронит|Na0.3Fe³⁺2[(Si,Al)4O10](OH)2·nH2O|м|
+Сапонит|Ca0.25(Mg,Fe)3[(Si,Al)4O10](OH)2·nH2O|м|
+@11|Слоистые силикаты|Группа слюд
+Мусковит|KAl2[AlSi3O10](OH,F)2|м|фуксит;серицит
+Парагонит|NaAl2[AlSi3O10](OH,F)2||
+Селадонит|K(MgFe³⁺)[Si4O10](OH)2||
+Флогопит|KMg3[AlSi3O10](OH,F)2|м|
+Аннит|KFe²⁺3[AlSi3O10](OH,F)2|м|биотит
+Трилитионит|K(Li,Al)3[AlSi3O10](F,OH)2|м|лепидолит
+Циннвальдит|K(LiFeAl)[AlSi3O10](OH,F)2|м|
+@11|Слоистые силикаты|Гидрослюды
+Иллит|K<1Al2[(Si,Al)4O10](OH)2|м|
+Глауконит|K<1(Fe³⁺,Al,Mg)2[(Si,Al)4O10](OH)2|м|
+Вермикулит|(Mg,Fe,Al)3[(Si,Al)4O10](OH)2·4H2O|м|
+@11|Слоистые силикаты|Группа хлоритов
+Клинохлор|(Mg,Fe²⁺)5Al[AlSi3O10](OH)8|м|кеммерерит
+Шамозит|(Fe²⁺,Mg)5Al[AlSi3O10](OH)8|м|
+@11|Слоистые силикаты|Слои иного типа
+Пренит|Ca2Al[AlSi3O10](OH)2|р|
+Петалит|LiAl[Si4O10]|м|
+Датолит|Ca2[B2Si2O8(OH)2]|м|
+@12|Каркасные алюмосиликаты|Калиевые полевые шпаты
+Санидин|K[AlSi3O8]|м|
+Ортоклаз|K[AlSi3O8]|м|адуляр;пертиты
+Микроклин|K[AlSi3O8]|л|амазонит
+@12|Каркасные алюмосиликаты|Плагиоклазы
+Альбит|Na[AlSi3O8]|л|клевеландит;сахаровидный альбит
+Олигоклаз|An10–30||беломорит
+Андезин|An30–50||
+Лабрадор|An50–70||
+Битовнит|An70–90||
+Анортит|Ca[Al2Si2O8]|л|
+@12|Каркасные алюмосиликаты|Фельдшпатоиды
+Нефелин|(Na,K)[AlSiO4]|г|
+Кальсилит|K[AlSiO4]|г|
+@12|Каркасные алюмосиликаты|Группа скаполита
+Мейонит|Ca4[Al2Si2O8]3(CO3)|т|
+Мариалит|Na4[AlSi3O8]3Cl|т|
+@12|Каркасные алюмосиликаты|Группа содалита
+Содалит|Na8[AlSiO4]6Cl2|к|
+Лазурит|Ca2Na6[AlSiO4]6(SO4,S²⁻)2|к|
+@12|Каркасные алюмосиликаты|Группа канкринита
+Канкринит|Na6Ca2[AlSiO4]6(CO3)2·2H2O|г|
+Вишневит|Na8[AlSiO4]6(SO4)·2H2O|г|
+@12|Каркасные алюмосиликаты|Цеолиты
+Лейцит|K[AlSi2O6]|к/т|
+Анальцим|Na[AlSi2O6]·H2O|к|
+Поллуцит|(Cs,Na)[AlSi2O6]·H2O|к|
+Натролит|Na2[Al2Si3O10]·2H2O|р|
+Ломонтит|Ca[Al2Si4O12]·4H2O|м|
+Стильбит (десмин)|NaCa4[Al9Si27O72]·28H2O|м|
+Клиноптилолит|(Na,K,Ca0.5)6[Al6Si30O72]·20H2O|м|`;
+const U=a=>[...new Set(a)], sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}, esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const sy={к:'Кубическая',т:'Тетрагональная',тр:'Тригональная',г:'Гексагональная',р:'Ромбическая',м:'Моноклинная',л:'Триклинная',а:'Аморфное состояние'};let p,c,g;const M=[];for(let l of raw.split('\n')){if(l[0]==='@'){[p,c,g]=l.slice(1).split('|');continue}let[n,f,s,v]=l.split('|');M.push({n,f,s,c,g,p,v:v?v.split(';'):[]})}const notes={"Бёмит": "Боксит — минеральная смесь, указан рядом с гидроокислами Al.", "Диаспор": "Боксит — минеральная смесь.", "Гиббсит (гидраргиллит)": "Боксит — минеральная смесь.", "Гётит": "Лимонит — минеральная смесь.", "Лепидокрокит": "Лимонит — минеральная смесь.", "Монтмориллонит": "Бентонит — минеральная смесь группы смектитов.", "Нонтронит": "Бентонит — минеральная смесь группы смектитов.", "Сапонит": "Бентонит — минеральная смесь группы смектитов.", "Лизардит": "Гарниерит (Ni), змеевик (минеральная смесь) указаны у группы серпентина.", "Антигорит": "Змеевик — минеральная смесь.", "Фторапатит": "Сахаровидный апатит; фосфорит — минеральная смесь.", "Гидроксилапатит": "Сахаровидный апатит; фосфорит — минеральная смесь.", "Самарскит-(Y)": "В списке также указано метамиктное состояние.", "Эшинит-(Ce)": "В списке также указано метамиктное состояние.", "Пирохлор": "В списке также указано метамиктное состояние.", "Браннерит": "В списке также указано метамиктное состояние.", "Циркон": "В списке также указано метамиктное состояние.", "Торит": "В списке также указано метамиктное состояние.", "Коффинит": "В списке также указано метамиктное состояние.", "Перовскит": "Ромбическая, псевдокубическая.", "α-Кварц": "Ниже 573 °C.", "β-Кварц": "Выше 573 °C.", "Акантит": "Ниже 105 °C по учебному списку.", "Аргентит": "Выше 105 °C по учебному списку.", "Альбит": "An0–10.", "Анортит": "An90–100.", "Графит": "2H — гексагональный, 3R — тригональный.", "Силлиманит": "Полиморфен с кианитом и андалузитом."};const classes=U(M.map(m=>m.c)), B=[];const syn=m=>m.s?m.s.split('/').map(x=>sy[x]).join(' / '):'';function add(m,t,q,a,w){w=U(w).filter(x=>x&&x!==a);if(w.length>=2)B.push({id:B.length,n:m.n,t,q,a,w,c:m.c,p:m.p,e:[m.n,m.f,syn(m),m.g,notes[m.n]].filter(Boolean).join(' · ')})}for(let m of M){let near=M.filter(x=>x.c===m.c&&x.n!==m.n), all=M.filter(x=>x.n!==m.n), comp=/^(An|Fs)/.test(m.f);if(m.f){let w=U(near.map(x=>x.f)).filter(x=>x!==m.f);if(comp)w=all.filter(x=>x.f.startsWith(m.f.slice(0,2))).map(x=>x.f).concat(m.f.startsWith('An')?['An0–10','An90–100']:['Fs0–10','Fs50–100']);if(w.length<2)w=all.map(x=>x.f);add(m,comp?'Составы':'Формулы',`${comp?'Какой интервал состава':'Какая формула'} у минерала «${m.n}»?`,m.f,w);if(!comp&&M.filter(x=>x.f===m.f).length===1&&!['Кианит (дистен)','Андалузит','Силлиманит'].includes(m.n))add(m,'Формулы',`Какому минералу соответствует ${m.f}?`,m.n,(near.length>=2?near:all).map(x=>x.n))}if(m.s)add(m,'Сингонии',`Какое структурное состояние или сингония указаны для «${m.n}»?`,syn(m),Object.entries(sy).filter(([k])=>!m.s.split('/').includes(k)&&k!=='а').map(x=>x[1]));add(m,'Классификация',`К какому разделу списка относится «${m.n}»?`,m.c,classes);if(m.g.startsWith('Группа')||['Пиральспиты','Уграндиты','Плагиоклазы','Цеолиты','Гидрослюды','Калиевые полевые шпаты','Ортопироксены','Клинопироксены','Амфиболы','Кальциевые клинопироксены','Щелочные клинопироксены','Магнезиально-железистые амфиболы','Кальциевые и кальций-натровые амфиболы','Роговые обманки','Натриевые амфиболы','Диортосиликаты','Орто-диортосиликаты','Купоросы','Урановые слюдки'].includes(m.g)){add(m,'Классификация',`Какой минерал относится к подразделу «${m.g}»?`,m.n,all.filter(x=>x.g!==m.g).map(x=>x.n))}for(let v of m.v)add(m,'Разновидности',`Рядом с каким минералом указано название «${v}»?`,m.n,all.filter(x=>!x.v.includes(v)).map(x=>x.n))}
+function extra(n,t,q,a,w){add(M.find(m=>m.n===n),t,q,a,w)}
+extra('Акантит','Сингонии','Какая модификация Ag2S указана в списке при температуре ниже 105 °C?','Акантит',['Аргентит','Галенит']);
+extra('Аргентит','Сингонии','Какая модификация Ag2S указана в списке при температуре выше 105 °C?','Аргентит',['Акантит','Галенит']);
+extra('Сфалерит','Разновидности','Какая разновидность сфалерита содержит Fe по списку?','Марматит',['Клейофан','Шмальтин']);
+extra('Скуттерудит','Разновидности','Какое название связано с составом (Co,Ni) в группе скуттерудита?','Шмальтин',['Хлоантит','Марматит']);
+extra('Никельскуттерудит','Разновидности','Какое название связано с составом (Ni,Co) в группе скуттерудита?','Хлоантит',['Шмальтин','Марматит']);
+extra("α-Кварц","Сингонии","Какая модификация кварца указана ниже 573 °C?","α-Кварц",["β-Кварц", "Коэсит"]);
+extra("β-Кварц","Сингонии","Какая модификация кварца указана выше 573 °C?","β-Кварц",["α-Кварц", "Коэсит"]);
+extra("Бёмит","Разновидности","Какая минеральная смесь указана рядом с гидроокислами алюминия?","Боксит",["Лимонит", "Бентонит"]);
+extra("Монтмориллонит","Разновидности","Какая минеральная смесь указана у группы смектитов?","Бентонит",["Боксит", "Фосфорит"]);
+extra("Лепидокрокит","Разновидности","Какая минеральная смесь указана рядом с гидроокислами железа?","Лимонит",["Боксит", "Бентонит"]);
+extra("Лизардит","Разновидности","Какая минеральная смесь указана у группы серпентина?","Змеевик",["Боксит", "Фосфорит"]);
+extra("Лизардит","Разновидности","Какое никельсодержащее название указано у группы серпентина?","Гарниерит",["Кеммерерит", "Фуксит"]);
+extra("Фторапатит","Разновидности","Какая минеральная смесь указана у группы апатита?","Фосфорит",["Бентонит", "Лимонит"]);
+extra("Фторапатит","Разновидности","Какое описание разновидности указано у группы апатита?","Сахаровидный",["Деревянистый", "Фарфоровидный"]);
+extra("Альбит","Составы","Какой интервал состава указан для альбита?","An0–10",["An10–30", "An90–100"]);
+extra("Анортит","Составы","Какой интервал состава указан для анортита?","An90–100",["An0–10", "An70–90"]);
+extra("Графит","Сингонии","Какая сингония у политипа графита 2H?","Гексагональная",["Тригональная", "Кубическая"]);
+extra("Графит","Сингонии","Какая сингония у политипа графита 3R?","Тригональная",["Гексагональная", "Кубическая"]);
+const root=document.getElementById('app'), key='mineralogy-course-v3';let P={seen:[],mastered:[],runs:0,best:0,wrong:[],session:null}, storage=true;try{let x=localStorage.getItem(key);if(x)P={...P,...JSON.parse(x)}}catch(e){storage=false}function save(){try{localStorage.setItem(key,JSON.stringify(P))}catch(e){storage=false}}P.seen=Array.isArray(P.seen)?P.seen:[];P.mastered=Array.isArray(P.mastered)?P.mastered:[];P.wrong=Array.isArray(P.wrong)?P.wrong.filter(i=>B[i]):[];let S=P.session;if(S&&(!Array.isArray(S.ids)||!Array.isArray(S.opts)||!Array.isArray(S.answers)||!Number.isInteger(S.i)||!B[S.ids[S.i]]||!S.ids.every(i=>B[i])||!Array.isArray(S.opts[S.i]))){S=null;P.session=null;save()}function persist(){P.session=S;save()}const stat=(a,b,c)=>`<div class="stats"><div><b>${a[0]}</b>${a[1]}</div><div><b>${b[0]}</b>${b[1]}</div><div><b>${c[0]}</b>${c[1]}</div></div>`;const bar=(g,b=0)=>`<div class="bar"><span style="width:${g}%"></span><span style="width:${b}%;background:#c64e4e"></span></div>`;const btn=(id,t,primary=false)=>`<button id="${id}" ${primary?'class="primary"':''}>${t}</button>`;function on(id,f){let e=document.getElementById(id);if(e)e.onclick=f}function home(){root.innerHTML=`<small>ОНЛАЙН-ТРЕНАЖЁР · 12 СТРАНИЦ</small><h1>Минералогия — зачёт</h1>${stat([M.length,'Позиций'],[B.length,'Заданий'],[Math.round(P.seen.length/M.length*100)+'%','Охват'])}${bar(P.seen.length/M.length*100)}<p>Верно хотя бы раз: ${P.mastered.length} · Вариантов: ${P.runs} · Лучший результат: ${P.best}/20</p>${!storage?'<p class="red">Браузер блокирует сохранение. Используйте экспорт прогресса.</p>':''}${S?btn('resume','Продолжить текущий тест',true):''}<label>Раздел</label><select id="class">${['Все разделы',...classes].map(x=>`<option>${esc(x)}</option>`).join('')}</select><label>Тип вопросов</label><select id="type">${['Все типы',...U(B.map(q=>q.t))].map(x=>`<option>${esc(x)}</option>`).join('')}</select>${btn('exam','Начать зачёт · 20 вопросов · 3 жизни',true)}${btn('train','Тренировка до конца')}${btn('unseen','Освоить непройденные минералы ('+(M.length-P.seen.length)+')')}${P.wrong.length?btn('retry','Повторить последние ошибки'):''}${btn('catalog','Справочник и прогресс')}${btn('export','Экспорт прогресса')}${btn('import','Импорт прогресса')}<input type="file" id="file" accept=".json" hidden style="display:none">${btn('reset','Сбросить прогресс')}<small>Сверено по фотографиям страниц 1–12 (2025). Формулы приведены в учебной записи; дополнительные сведения — в справочнике.</small>`;on('resume',render);on('exam',()=>start('exam'));on('train',()=>start('train'));on('unseen',()=>start('unseen'));on('retry',()=>start('retry'));on('catalog',catalog);on('export',()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(P)],{type:'application/json'}));a.download='mineralogy-progress.json';document.body.appendChild(a);a.click();setTimeout(()=>{a.remove();URL.revokeObjectURL(a.href)},30000)});on('import',()=>document.getElementById('file').click());document.getElementById('file').onchange=async e=>{try{let x=JSON.parse(await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsText(e.target.files[0])}));if(!Array.isArray(x.seen)||!Array.isArray(x.mastered)||!Array.isArray(x.wrong))throw Error();P={...P,...x,wrong:[],session:null};S=null;save();home()}catch{alert('Не удалось прочитать файл прогресса')}};on('reset',()=>{if(confirm('Удалить весь личный прогресс?')){P={seen:[],mastered:[],runs:0,best:0,wrong:[],session:null};S=null;save();home()}})}
+function start(mode,cl,ty){cl=cl||document.getElementById('class')?.value||'Все разделы';ty=ty||document.getElementById('type')?.value||'Все типы';let pool=B.filter(q=>mode==='exam'||(mode==='retry'?P.wrong.includes(q.id):mode==='unseen'?!P.seen.includes(q.n):(cl==='Все разделы'||q.c===cl)&&(ty==='Все типы'||q.t===ty)));if(!pool.length){alert('Нет вопросов для этого режима');return}let groups=new Map;for(let q of sh(pool)){if(!groups.has(q.n))groups.set(q.n,[]);groups.get(q.n).push(q)}let ids=[], names=sh([...groups.keys()]);for(let k=0;ids.length<20;k++){let before=ids.length;for(let n of names){let q=groups.get(n)[k];if(q)ids.push(q.id);if(ids.length===20)break}if(before===ids.length)break}S={mode,cl,ty,ids,opts:ids.map(id=>sh([B[id].a,...sh(B[id].w).slice(0,2)])),i:0,answers:[]};persist();render()}
+function render(){if(!S)return home();let q=B[S.ids[S.i]], a=S.answers[S.i], good=S.answers.filter(x=>x.ok).length,bad=S.answers.length-good,done=S.i===S.ids.length-1||S.mode==='exam'&&bad>=3;root.innerHTML=`<small>${S.mode==='exam'?'ЗАЧЁТ':S.mode==='retry'?'РАБОТА НАД ОШИБКАМИ':'ТРЕНИРОВКА'} · ${esc(q.t)}</small>${stat([`${S.i+1}/${S.ids.length}`,'Вопрос'],[good,'Верно'],[bad,'Ошибок'])}${bar(good/S.ids.length*100,bad/S.ids.length*100)}${S.mode==='exam'?`<p class="red">Жизни: ${'♥ '.repeat(Math.max(0,3-bad))}${'♡ '.repeat(Math.min(3,bad))}</p>`:''}<h2>${esc(q.q)}</h2>${S.opts[S.i].map((o,j)=>`<button data-j="${j}" ${a?'disabled':''} class="${a?(o===q.a?'ok':o===a.choice?'bad':''):''}">${'АБВ'[j]}. ${esc(o)}</button>`).join('')}${a?`<div class="feedback"><b class="${a.ok?'green':'red'}">${a.ok?'✓ Правильно!':'✕ Неправильно'}</b><p>Правильный ответ: <b>${esc(q.a)}</b></p><p>${esc(q.e)}</p><small>Страница ${q.p}</small></div>${btn('next',done?'Итоги':'Следующий вопрос →',true)}`:''}${btn('home','В меню (сохранить тест)')}`;root.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>{if(S.answers[S.i])return;let choice=S.opts[S.i][+b.dataset.j],ok=choice===q.a;S.answers.push({id:q.id,choice,ok});P.seen=U([...P.seen,q.n]);if(ok)P.mastered=U([...P.mastered,q.n]);persist();render()});on('next',()=>{if(done)finish();else{S.i++;persist();render()}});on('home',home)}
+function finish(){let old=S,g=old.answers.filter(x=>x.ok).length,b=old.answers.length-g;P.runs++;if(old.ids.length===20)P.best=Math.max(P.best,g);P.wrong=old.answers.filter(x=>!x.ok).map(x=>x.id);S=null;persist();root.innerHTML=`<h1>${old.mode==='exam'?(g>=18?'Зачтено!':'Не зачтено'):'Тренировка завершена'}</h1>${stat([g+'/'+old.ids.length,'Результат'],[b,'Ошибок'],[old.ids.length-old.answers.length,'Пропущено'])}<p>${old.mode==='exam'&&b>=3?'Третья ошибка — зачёт прекращён.':''}</p>${btn('again','Новый вариант',true)}${P.wrong.length?btn('retry','Повторить ошибки'):''}${btn('unseen','Продолжить освоение списка')}${btn('home','Главное меню')}<h2>Статистика по темам</h2>${U(old.answers.map(a=>B[a.id].t)).map(t=>{let a=old.answers.filter(x=>B[x.id].t===t),g=a.filter(x=>x.ok).length;return `<p>${esc(t)} — ${g}/${a.length}</p>${bar(g/a.length*100,(a.length-g)/a.length*100)}`}).join('')}<h2>Разбор ошибок</h2>${old.answers.filter(a=>!a.ok).map(a=>{let q=B[a.id];return `<div class="item"><b>${esc(q.q)}</b><p class="red">✕ ${esc(a.choice)}</p><p class="green">✓ ${esc(q.a)}</p><small>${esc(q.e)} · стр. ${q.p}</small></div>`}).join('')||'Ошибок нет!'}`;on('again',()=>start(old.mode==='exam'?'exam':'train',old.cl,old.ty));on('retry',()=>start('retry'));on('unseen',()=>start('unseen'));on('home',home)}
+function catalog(){root.innerHTML=`<h1>Справочник</h1><input id="search" placeholder="Название, формула, разновидность"><select id="page"><option value="">Все страницы</option>${Array.from({length:12},(_,i)=>`<option value="${i+1}">Страница ${i+1}</option>`).join('')}</select>${btn('home','Главное меню')}<div id="list"></div>`;function show(){let s=document.getElementById('search').value.toLowerCase(),p=document.getElementById('page').value;document.getElementById('list').innerHTML=M.filter(m=>(!p||m.p===p)&&[m.n,m.f,...m.v].join(' ').toLowerCase().includes(s)).map(m=>`<div class="item"><b>${esc(m.n)}</b> ${P.mastered.includes(m.n)?'<span class="green">✓</span>':P.seen.includes(m.n)?'· изучался':'· не изучался'}<p>${esc(m.f)} · ${esc(syn(m))}</p><small>${esc(m.c)} · ${esc(m.g)} · стр. ${m.p}<br>${esc(m.v.join(', '))}<br>${esc(notes[m.n]||'')}</small></div>`).join('')}document.getElementById('search').oninput=show;document.getElementById('page').onchange=show;on('home',home);show()}home();
+</script></html>
